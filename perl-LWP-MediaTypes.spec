@@ -2,7 +2,7 @@
 
 Summary:	Media types and mailcap processing
 Name:		perl-%{modname}
-Version:	6.04
+Version:	6.05
 Release:	1
 License:	GPLv2+ or Artistic
 Group:		Development/Perl
