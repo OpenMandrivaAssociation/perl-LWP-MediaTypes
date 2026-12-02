@@ -3,10 +3,10 @@
 Summary:	Media types and mailcap processing
 Name:		perl-%{modname}
 Version:	6.05
-Release:	1
+Release:	2
 License:	GPLv2+ or Artistic
 Group:		Development/Perl
-Url:		https://search.cpan.org/dist/%{modname}
+Url:		https://metacpan.org/release/LWP-MediaTypes
 Source0:	https://www.cpan.org/modules/by-module/LWP/LWP-MediaTypes-%{version}.tar.gz
 BuildArch:	noarch
 BuildRequires:	perl(Test)
